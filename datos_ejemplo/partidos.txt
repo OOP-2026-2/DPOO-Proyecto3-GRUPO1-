@@ -1,0 +1,9 @@
+OFICIAL;2026-11-09;FINALIZADO;2-1;Séneca FC,Liga ASCUN Fútbol,2026,Universidad Nacional,Estadio El Campín
+OFICIAL;2026-11-23;PROGRAMADO;;Séneca FC,Liga ASCUN Fútbol,2026,Universidad Javeriana,Cancha Séneca
+OFICIAL;2026-09-14;FINALIZADO;1-1;Séneca FC,Liga ASCUN Fútbol,2026,Universidad de los Andes,Cancha Séneca
+OFICIAL;2026-09-28;FINALIZADO;0-2;Séneca FC,Liga ASCUN Fútbol,2026,Universidad del Rosario,Estadio Rosarista
+OFICIAL;2026-10-03;FINALIZADO;1-0;Séneca FC,Torneo Los Cerros Fútbol,2026,Club Los Cerros,Cancha Los Cerros
+OFICIAL;2026-10-12;FINALIZADO;3-0;Séneca FC,Liga ASCUN Fútbol,2026,Universidad Externado,Cancha Séneca
+OFICIAL;2026-10-17;FINALIZADO;0-1;Séneca FC,Torneo Los Cerros Fútbol,2026,Club Andino,Cancha Séneca
+OFICIAL;2026-10-26;FINALIZADO;2-2;Séneca FC,Liga ASCUN Fútbol,2026,Universidad de La Sabana,Campus La Sabana
+INTERNO;2026-11-02;FINALIZADO;3-1;Séneca FC,Séneca B,PRACTICA
