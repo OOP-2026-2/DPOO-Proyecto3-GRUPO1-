@@ -29,6 +29,7 @@ public class TablaDatos<T> extends JScrollPane {
         };
 
         tabla = new JTable(modelo);
+        tabla.getTableHeader().setReorderingAllowed(false);
         tabla.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
         tabla.setRowHeight(24);
         tabla.setFillsViewportHeight(true);
